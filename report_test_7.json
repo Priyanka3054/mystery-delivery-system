@@ -1,0 +1,23 @@
+{
+    "A1": {
+        "packages_delivered": 0,
+        "total_distance": 0,
+        "avg_distance_per_package": 0
+    },
+    "A2": {
+        "packages_delivered": 1,
+        "total_distance": 37.66,
+        "avg_distance_per_package": 37.66
+    },
+    "A3": {
+        "packages_delivered": 6,
+        "total_distance": 233.82,
+        "avg_distance_per_package": 38.97
+    },
+    "A4": {
+        "packages_delivered": 3,
+        "total_distance": 72.35,
+        "avg_distance_per_package": 24.12
+    },
+    "best_agent": "A4"
+}
